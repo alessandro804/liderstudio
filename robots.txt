@@ -1,8 +1,51 @@
-User-agent: *
+# ══════════════════════════════════════════════════════════════════
+# BUSCA: e daqui que vem gente.
+# Liberados, e nomeados um a um para nunca cairem por tabela
+# numa mudanca do grupo geral la embaixo.
+# ══════════════════════════════════════════════════════════════════
+User-agent: Googlebot
 Allow: /
 
-# Robos que raspam a web para treinar modelo de IA. O conteudo e do
-# Lider Commerce e nao foi publicado para virar material de treino.
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# ══════════════════════════════════════════════════════════════════
+# A PEDIDO DE ALGUEM.
+# Buscam a pagina na hora, para responder a pergunta de uma
+# pessoa. E para eles que o /llms.txt existe.
+# ══════════════════════════════════════════════════════════════════
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ══════════════════════════════════════════════════════════════════
+# TREINO: raspam a web para treinar modelo.
+# Barrados. Isto NAO tira o site das respostas de IA, que
+# vem dos dois grupos de cima.
+# ══════════════════════════════════════════════════════════════════
 User-agent: GPTBot
 Disallow: /
 
@@ -60,15 +103,11 @@ Disallow: /
 User-agent: AI2Bot
 Disallow: /
 
-# Estes NAO estao barrados de proposito: eles buscam a pagina na hora
-# para responder alguem que perguntou, e e para eles que o /llms.txt
-# existe. Barrar aqui seria sair dos resultados de IA, nao se
-# proteger de copia.
-# permitido: OAI-SearchBot
-# permitido: ChatGPT-User
-# permitido: Claude-User
-# permitido: Claude-SearchBot
-# permitido: PerplexityBot
-# permitido: Perplexity-User
+# o resto do mundo
+User-agent: *
+Allow: /
+
+# ★ CSS e JS nunca sao barrados: sem eles o Googlebot nao
+#   desenha a pagina, e julga o que nao conseguiu ver.
 
 Sitemap: https://liderstudio.com/sitemap.xml
