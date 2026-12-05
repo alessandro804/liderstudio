@@ -20,6 +20,12 @@ nome da empresa. Lider Studio e a marca dessa frente de trabalho.
 - [Website and online store development](https://liderstudio.com/en/): ingles
 - [Creacion de sitios web y tiendas online](https://liderstudio.com/es/): espanhol
 
+## Ferramentas gratuitas
+- [Analisador de sites](https://liderstudio.com/analisador/): informe um endereco e receba
+  velocidade, SEO tecnico, comportamento no celular e os elementos que o
+  buscador procura. Sem cadastro e sem custo. Tambem em
+  [ingles](https://liderstudio.com/en/analyzer/) e [espanhol](https://liderstudio.com/es/analizador/).
+
 ## Contato
 - WhatsApp e telefone: +55 37 98410-2079
 - E-mail: alessandro@lidercommerce.com.br
