@@ -62,6 +62,66 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://liderstudio.com/ferramentas/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liderstudio.com/en/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liderstudio.com/es/herramientas/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/ferramentas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liderstudio.com/conversao/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/conversao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liderstudio.com/en/conversion/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/conversao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liderstudio.com/es/conversion/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/conversao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://liderstudio.com/es/conversion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liderstudio.com/"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://liderstudio.com/orcamento/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://liderstudio.com/orcamento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://liderstudio.com/en/quote/"/>
