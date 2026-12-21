@@ -1,32 +1,40 @@
 # Lider Studio
 
-> Criacao de sites, lojas virtuais e paginas de captacao, com projeto sob
-> medida e sem modelo pronto. Da Lider Commerce LTDA, agencia que opera as
-> vendas de mais de 300 empresas em marketplaces desde 2022.
+> Criação de sites institucionais sob medida, sem modelo pronto, entregues
+> em 2 dias. Da Lider Commerce LTDA, agência que opera as vendas de mais de
+> 300 empresas em marketplaces desde 2022.
 
 ## O que entrega
-- Site institucional, loja virtual e pagina de captacao
-- Projeto, texto, programacao, publicacao e dominio por conta da agencia
-- Manutencao e alteracoes pela propria equipe: o cliente nao edita o site
-- Atendimento em portugues, ingles e espanhol
+- Site institucional com projeto, textos, programação e publicação feitos pela agência
+- Já incluso: hospedagem, certificado de segurança, botão de WhatsApp ou formulário, e indexação no Google e no Bing
+- Prazo de entrega: 2 dias com o conteúdo em mãos; garantia de 90 dias contra defeito
+- Sem contrato de permanência e sem mensalidade obrigatória
+- O código-fonte é do cliente; a equipe guarda uma cópia de trabalho para os ajustes e as atualizações
+- Atendimento em português, inglês e espanhol
 
 ## Quem assina
 Lider Commerce LTDA, CNPJ 46.480.030/0001-43, Nova Serrana, Minas Gerais,
-Brasil. Contrato, nota fiscal do servico e garantia da entrega saem no
-nome da empresa. Lider Studio e a marca dessa frente de trabalho.
+Brasil. Contrato, nota fiscal do serviço e garantia da entrega saem no
+nome da empresa. Lider Studio é a marca dessa frente de trabalho.
 
-## Paginas
-- [Criacao de sites e lojas virtuais](https://liderstudio.com/): portugues
-- [Website and online store development](https://liderstudio.com/en/): ingles
-- [Creacion de sitios web y tiendas online](https://liderstudio.com/es/): espanhol
+## Páginas
+- [Criação de sites para empresas](https://liderstudio.com/): português
+- [Website development for companies](https://liderstudio.com/en/): inglês
+- [Creación de sitios web para empresas](https://liderstudio.com/es/): espanhol
+- [Ferramentas gratuitas](https://liderstudio.com/ferramentas/): a lista completa, também em [inglês](https://liderstudio.com/en/tools/) e [espanhol](https://liderstudio.com/es/herramientas/)
 
 ## Ferramentas gratuitas
-- [Analisador de sites](https://liderstudio.com/analisador/): informe um endereco e receba
-  velocidade, SEO tecnico, comportamento no celular e os elementos que o
-  buscador procura. Sem cadastro e sem custo. Tambem em
-  [ingles](https://liderstudio.com/en/analyzer/) e [espanhol](https://liderstudio.com/es/analizador/).
+Todas sem cadastro e sem custo.
+- [Analisador de sites gratuito](https://liderstudio.com/analisador/): Velocidade, SEO técnico, celular e o que falta para o Google entender o seu site. Sem cadastro. Também em [inglês](https://liderstudio.com/en/analyzer/) e [espanhol](https://liderstudio.com/es/analizador/).
+- [Simulador de orçamento de site](https://liderstudio.com/orcamento/): Monte o seu site na tela e veja a faixa de preço na hora. Sem cadastro e sem compromisso. Também em [inglês](https://liderstudio.com/en/quote/) e [espanhol](https://liderstudio.com/es/presupuesto/).
+- [Calculadora de taxa de conversão](https://liderstudio.com/conversao/): Veja quanto o seu site deixa de vender hoje, e quanto renderia com uma conversão melhor. Também em [inglês](https://liderstudio.com/en/conversion/) e [espanhol](https://liderstudio.com/es/conversion/).
+- [Gerador de paleta de cores](https://liderstudio.com/paleta-de-cores/): Combinações de cores prontas para a identidade da sua empresa, com os códigos para copiar. Também em [inglês](https://liderstudio.com/en/color-palette/) e [espanhol](https://liderstudio.com/es/paleta-de-colores/).
+- [Gerador de QR Code](https://liderstudio.com/qr-code/): QR Code grátis para site, WhatsApp, Pix e Wi-Fi, sem cadastro e sem validade. Também em [inglês](https://liderstudio.com/en/qr-code/) e [espanhol](https://liderstudio.com/es/codigo-qr/).
+- [Gerador de assinatura de e-mail](https://liderstudio.com/assinatura-de-email/): Assinatura de e-mail profissional grátis, pronta para Gmail, Outlook e Apple Mail. Também em [inglês](https://liderstudio.com/en/email-signature/) e [espanhol](https://liderstudio.com/es/firma-de-correo/).
+- [Verificador de domínio](https://liderstudio.com/verificar-dominio/): Descubra na hora se o .com.br e o .com que você quer estão livres. Também em [inglês](https://liderstudio.com/en/domain-checker/) e [espanhol](https://liderstudio.com/es/comprobar-dominio/).
+- [Gerador de nomes para empresa](https://liderstudio.com/nomes-para-empresa/): Ideias de nomes por ramo e estilo, cada uma com o domínio para conferir. Também em [inglês](https://liderstudio.com/en/business-name-generator/) e [espanhol](https://liderstudio.com/es/nombres-para-empresas/).
 
 ## Contato
 - WhatsApp e telefone: +55 37 98410-2079
 - E-mail: alessandro@lidercommerce.com.br
-- Formulario de orcamento: https://liderstudio.com/#pedido
+- Formulário de orçamento: https://liderstudio.com/#pedido
