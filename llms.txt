@@ -33,6 +33,7 @@ Todas sem cadastro e sem custo.
 - [Gerador de assinatura de e-mail](https://liderstudio.com/assinatura-de-email/): Assinatura de e-mail profissional grátis, pronta para Gmail, Outlook e Apple Mail. Também em [inglês](https://liderstudio.com/en/email-signature/) e [espanhol](https://liderstudio.com/es/firma-de-correo/).
 - [Verificador de domínio](https://liderstudio.com/verificar-dominio/): Descubra na hora se o .com.br e o .com que você quer estão livres. Também em [inglês](https://liderstudio.com/en/domain-checker/) e [espanhol](https://liderstudio.com/es/comprobar-dominio/).
 - [Gerador de nomes para empresa](https://liderstudio.com/nomes-para-empresa/): Ideias de nomes por ramo e estilo, cada uma com o domínio para conferir. Também em [inglês](https://liderstudio.com/en/business-name-generator/) e [espanhol](https://liderstudio.com/es/nombres-para-empresas/).
+- [Gerador de política de privacidade](https://liderstudio.com/gerador-de-politica-de-privacidade/): Política de privacidade para o seu site, no padrão da LGPD, pronta para copiar. Também em [inglês](https://liderstudio.com/en/privacy-policy-generator/) e [espanhol](https://liderstudio.com/es/generador-de-politica-de-privacidad/).
 
 ## Contato
 - WhatsApp e telefone: +55 37 98410-2079
